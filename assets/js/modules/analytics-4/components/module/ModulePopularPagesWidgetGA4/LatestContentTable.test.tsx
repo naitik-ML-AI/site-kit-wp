@@ -184,8 +184,8 @@ describe( 'LatestContentTable', () => {
 			'Title',
 			'Pageviews',
 			'Sessions',
-			'Engaged Sessions',
-			'Session Duration',
+			'Engaged sessions',
+			'Session duration',
 		] );
 
 		expect(
